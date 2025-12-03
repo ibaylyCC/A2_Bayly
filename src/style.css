@@ -1,0 +1,33 @@
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    padding: 5rem;
+    background-color: darkolivegreen;
+}
+
+title {
+
+}
+
+div {
+    background-color: greenyellow;
+    padding: 2rem;
+    border-radius: 2rem;
+    word-break: break-all;
+}
+
+button {
+    background-color: green;
+    border-radius: 1rem;
+    color: white;
+    text-align: center;
+}
+
+ul {
+    padding: 0;
+    margin: 0;
+    background-color: lightgreen;
+    padding: 3rem;
+    border-radius: 2rem;
+}
+
